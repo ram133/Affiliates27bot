@@ -1,0 +1,29 @@
+name: Optional Deal Poster (manual)
+
+# This workflow can later be used to auto-post deals.
+# For now it is manual only so you control when it runs.
+# To enable auto-posting you would need:
+# 1. BOT_TOKEN as a repository secret
+# 2. A channel / chat ID where the bot is admin
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: 'Message to post (optional)'
+        required: false
+        default: 'Check the latest deals in the bot! /deals'
+
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Info
+        run: |
+          echo "This is a placeholder workflow."
+          echo "To enable real auto-posting:"
+          echo "1. Add BOT_TOKEN as a GitHub Actions secret"
+          echo "2. Add CHANNEL_ID secret (the chat/channel the bot can post to)"
+          echo "3. Expand this workflow to call the Telegram Bot API"
+          echo ""
+          echo "Message that would be posted: ${{ github.event.inputs.message }}"
