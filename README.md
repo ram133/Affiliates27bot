@@ -1,95 +1,111 @@
 # Affiliates27bot
 
-Telegram bot with a full **affiliate / referral program** for [@Affiliates27bot](https://t.me/Affiliates27bot).
+**Live site:** [https://ram133.github.io/Affiliates27bot/](https://ram133.github.io/Affiliates27bot/)  
+**Bot:** [@Affiliates27bot](https://t.me/Affiliates27bot)
+
+Open-source Telegram bot with a complete **affiliate / referral program**, deals catalog, points redemption, leaderboard and admin tools.
 
 ## Features
 
-- **Referral system**: Unique deep links (`t.me/Affiliates27bot?start=ref_USERID`)
-- Points & balance tracking
-- Referral leaderboard
-- Admin commands for stats and broadcasting
-- Clean command menu
-- SQLite persistence (easy to upgrade to Postgres later)
-- Ready for affiliate link generation / deal posting
-- Environment-based config (token never hard-coded)
+- Unique referral deep links (`t.me/Affiliates27bot?start=ref_USERID`)
+- Points system (configurable reward per referral)
+- Leaderboard of top affiliates
+- Deals / product catalog (`/deals`, admin can add/remove)
+- Points redemption store (`/redeem`)
+- Admin panel with stats + management commands
+- Clean inline keyboards + official bot command menu
+- SQLite database (easy to migrate to Postgres)
+- Daily ChST timestamp GitHub Action
+- Beautiful GitHub Pages landing page
 
 ## Quick Start
 
-1. Clone the repo
 ```bash
 git clone https://github.com/ram133/Affiliates27bot.git
 cd Affiliates27bot
-```
-
-2. Create virtual environment & install
-```bash
 python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
+source venv/bin/activate          # Windows: venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-3. Set your bot token
-```bash
 cp .env.example .env
-# Edit .env and put your token:
-# BOT_TOKEN=your_token_here
-```
-
-4. Run the bot
-```bash
+# Edit .env → set BOT_TOKEN and ADMIN_IDS
 python bot.py
 ```
 
 ## Commands
 
-| Command       | Description                          |
-|---------------|--------------------------------------|
-| `/start`      | Start / claim referral               |
-| `/referral`   | Your referral link + stats           |
-| `/balance`    | Current points balance               |
-| `/leaderboard`| Top referrers                        |
-| `/help`       | Help message                         |
-| `/admin`      | Admin panel (owner only)             |
+| Command | Who | Description |
+|---------|-----|-------------|
+| `/start` | Everyone | Start / claim referral |
+| `/referral` | Everyone | Personal invite link + stats |
+| `/balance` | Everyone | Current points |
+| `/leaderboard` | Everyone | Top referrers |
+| `/deals` | Everyone | Browse affiliate deals |
+| `/redeem` | Everyone | Spend points on rewards |
+| `/help` | Everyone | Help message |
+| `/admin` | Admin | Stats panel |
+| `/adddeal` | Admin | Add a new deal |
+| `/removedeal` | Admin | Deactivate a deal by ID |
+
+### Add a deal (admin)
+```
+/adddeal Awesome Product | https://affiliate.link | Short description | $29.99
+```
 
 ## How the Affiliate Program Works
 
-1. User A shares their unique link: `https://t.me/Affiliates27bot?start=ref_123456789`
-2. User B clicks it and starts the bot
-3. User A receives points (default: 10 points per successful referral)
-4. Points can later be converted to real rewards, commissions, or payouts
+1. User gets a personal link via `/referral`
+2. Friend starts the bot with that link
+3. Referrer automatically receives points
+4. Points can be redeemed for rewards (`/redeem`)
 
-You can change the reward amount and add milestone bonuses easily in `config.py`.
+Default reward: **10 points** per referral (change in `.env` or `config.py`).
 
 ## Project Structure
 
 ```
 Affiliates27bot/
-├── bot.py              # Main entry point
-├── config.py           # Settings
-├── database.py         # SQLite helpers
+├── bot.py
+├── config.py
+├── database.py
 ├── handlers/
-│   ├── __init__.py
 │   ├── start.py
 │   ├── referral.py
+│   ├── deals.py
+│   ├── redeem.py
 │   ├── admin.py
 │   └── common.py
+├── .github/workflows/
+│   ├── daily-timestamp.yml
+│   └── post-deal.yml
+├── index.html          # GitHub Pages landing
 ├── requirements.txt
-├── .env.example
-└── README.md
+└── .env.example
 ```
 
-## Next Steps / Ideas
+## Environment Variables
 
-- Add real affiliate product links (Amazon, ClickBank, etc.)
-- Auto-post deals every X hours via GitHub Actions
-- Integrate Telegram Stars payments
-- Payout system (CryptoBot / USDT)
-- Multi-level (MLM-style) referrals
+```env
+BOT_TOKEN=your_bot_token_here
+ADMIN_IDS=123456789,987654321
+REFERRAL_REWARD=10
+```
+
+## GitHub Actions
+
+- **Daily Timestamp** – runs every day at 6:00 AM Chamorro Standard Time and commits a `.timestamp` file (keeps the repo active).
+- **Deal Poster** – placeholder ready for future auto-posting of deals to a channel.
+
+## Roadmap / Easy Next Steps
+
+- Connect real Telegram Stars payments
+- CryptoBot / USDT payouts
+- Multi-level referrals
 - Mini App dashboard
+- Auto-post deals on a schedule
 
 ## License
 
 MIT — free to use and modify.
 
 ---
-Built for @Affiliates27bot · Guam time (ChST)
+Built for @Affiliates27bot · Guam (ChST)
