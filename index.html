@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Affiliates27bot – Telegram Affiliate Bot</title>
+  <meta name="description" content="Telegram bot with a full affiliate / referral program. Earn points by inviting friends." />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #1a1d24;
+      --accent: #2aabee;
+      --accent2: #34c759;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+      flex: 1;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .logo {
+      width: 88px;
+      height: 88px;
+      background: linear-gradient(135deg, #2aabee, #34c759);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: white;
+      margin: 0 auto 1.25rem;
+      box-shadow: 0 8px 24px rgba(42, 171, 238, 0.3);
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid #2a2f3a;
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .features {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+    .feature span {
+      color: var(--accent2);
+      font-weight: 600;
+    }
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+      box-shadow: 0 4px 14px rgba(42, 171, 238, 0.4);
+    }
+    .btn-secondary {
+      background: #2a2f3a;
+      color: var(--text);
+      border: 1px solid #3a404c;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid #2a2f3a;
+    }
+    code {
+      background: #2a2f3a;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">A</div>
+      <h1>Affiliates27bot</h1>
+      <p class="subtitle">Telegram bot with a full affiliate & referral program</p>
+    </header>
+
+    <div class="card">
+      <h2>🚀 What it does</h2>
+      <div class="features">
+        <div class="feature"><span>✓</span> Unique referral links for every user</div>
+        <div class="feature"><span>✓</span> Points system (configurable rewards)</div>
+        <div class="feature"><span>✓</span> Leaderboard of top affiliates</div>
+        <div class="feature"><span>✓</span> Admin stats panel</div>
+        <div class="feature"><span>✓</span> Clean inline buttons & command menu</div>
+        <div class="feature"><span>✓</span> SQLite storage (easy to upgrade)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🔗 How the affiliate program works</h2>
+      <p style="color: var(--muted); margin-bottom: 0.75rem;">
+        1. User gets a personal link: <code>t.me/Affiliates27bot?start=ref_USERID</code><br>
+        2. Friend starts the bot with that link<br>
+        3. Referrer earns points automatically<br>
+        4. Points can later be converted to real rewards / payouts
+      </p>
+    </div>
+
+    <div class="buttons">
+      <a class="btn btn-primary" href="https://t.me/Affiliates27bot" target="_blank" rel="noopener">
+        Open Bot on Telegram
+      </a>
+      <a class="btn btn-secondary" href="https://github.com/ram133/Affiliates27bot" target="_blank" rel="noopener">
+        View Source on GitHub
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    Built for @Affiliates27bot · Open source · Guam (ChST)
+  </footer>
+</body>
+</html>
