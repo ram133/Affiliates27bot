@@ -50,6 +50,8 @@ async def button_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await help_handler(update, context)
     elif data == "deals":
         await deals_handler(update, context)
+    elif data == "redeem":
+        await redeem_handler(update, context)
     elif data.startswith("redeem_"):
         await redeem_callback(update, context)
     else:
