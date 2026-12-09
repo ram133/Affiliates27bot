@@ -6,8 +6,8 @@ from config import REFERRAL_REWARD
 async def help_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = (
         "❓ *Help – Affiliates Bot*\n\n"
-        "This bot runs an affiliate / referral program.\n\n"
-        "*How it works*\n"
+        "This bot runs an affiliate / referral program with deals and rewards.\n\n"
+        "*How to earn*\n"
         f"1. Get your unique link with /referral\n"
         f"2. Share it with friends\n"
         f"3. Earn *{REFERRAL_REWARD} points* for every new user\n\n"
@@ -16,8 +16,10 @@ async def help_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "/referral – Your invite link & stats\n"
         "/balance – Check your points\n"
         "/leaderboard – Top referrers\n"
+        "/deals – Browse current affiliate deals\n"
+        "/redeem – Spend points on rewards\n"
         "/help – This message\n\n"
-        "More features (deals, payouts, product links) coming soon."
+        "Admin commands: /admin, /adddeal, /removedeal"
     )
 
     if update.callback_query:
