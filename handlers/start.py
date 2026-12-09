@@ -15,21 +15,18 @@ async def start_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         except ValueError:
             referrer_id = None
 
-    # Register / get user (awards points if new + valid referrer)
-    db_user = get_or_create_user(
+    get_or_create_user(
         user_id=user.id,
         username=user.username,
         first_name=user.first_name,
         referrer_id=referrer_id,
     )
 
-    is_new = db_user.get("referrals_count", 0) == 0 and db_user.get("points", 0) == 0
-
     welcome = (
         f"👋 Welcome to *Affiliates*, {user.first_name}!\n\n"
         f"Earn points by inviting friends.\n"
         f"Every successful referral = *{REFERRAL_REWARD} points*.\n\n"
-        f"Use the buttons below or type /referral to get your personal invite link."
+        f"Browse deals, climb the leaderboard, and redeem rewards."
     )
 
     keyboard = [
@@ -38,7 +35,11 @@ async def start_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             InlineKeyboardButton("💰 Balance", callback_data="my_balance"),
         ],
         [
+            InlineKeyboardButton("🛍️ Deals", callback_data="deals"),
             InlineKeyboardButton("🏆 Leaderboard", callback_data="leaderboard"),
+        ],
+        [
+            InlineKeyboardButton("🎁 Redeem", callback_data="redeem"),
             InlineKeyboardButton("❓ Help", callback_data="help"),
         ],
     ]
