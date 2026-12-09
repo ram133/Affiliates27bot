@@ -1,0 +1,27 @@
+name: Daily Timestamp (ChST)
+
+on:
+  schedule:
+    # 6:00 AM Chamorro Standard Time (UTC+10) = 20:00 UTC previous day
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+jobs:
+  timestamp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create daily timestamp
+        run: |
+          echo "Daily activity timestamp - $(date -u)" > .timestamp
+          echo "ChST equivalent: $(TZ='Pacific/Guam' date)" >> .timestamp
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .timestamp
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: daily timestamp $(date -u +%Y-%m-%d)"
+          git push
