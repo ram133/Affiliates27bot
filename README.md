@@ -5,13 +5,14 @@ Earn points (and real commissions) by sharing. Forever free core. 100% free infr
 
 **Live site:** [https://ram133.github.io/Affiliates27bot/](https://ram133.github.io/Affiliates27bot/)  
 **Bot:** [@Affiliates27bot](https://t.me/Affiliates27bot)  
-**Hub:** [Digital Factory](https://github.com/ram133/digital_factory) · [Start Here](https://github.com/ram133/start-here)
+**Hub:** [Digital Factory](https://github.com/ram133/digital_factory) · [Start Here](https://github.com/ram133/start-here) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 
 [![Live Site](https://img.shields.io/badge/Live_Site-ram133.github.io%2FAffiliates27bot-22d3ee)](https://ram133.github.io/Affiliates27bot/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Telegram](https://img.shields.io/badge/Bot-@Affiliates27bot-26A5E4)](https://t.me/Affiliates27bot)
+[![Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/ram133)
 
-> Star this repo if you want more free affiliate tools. Watch for updates.
+> **Star this repo** if you want more free affiliate tools. **Watch** for updates. Share your referral link and help others earn while you earn.
 
 ---
 
@@ -100,6 +101,17 @@ Share your link in free communities, Telegram groups, X, Reddit (follow rules), 
 - Encourage leaderboard competition
 - Cross-promote from NEWS and Digital Factory
 - Keep the GitHub repo active (daily Action already does this)
+- Soft-ask for Stars whenever you share the bot
+
+---
+
+## Free Monetization & Ecosystem
+
+- This bot is the primary free cash engine for the whole system
+- Pair with [NEWS](https://github.com/ram133/NEWS) for daily distribution
+- Use [GROK](https://github.com/ram133/GROK) and [flex-ai](https://github.com/ram133/flex-ai) for content and leverage
+- Support the free work via [GitHub Sponsors](https://github.com/sponsors/ram133)
+- Live help: [services](https://github.com/ram133/services) — $1/min
 
 ---
 
@@ -154,8 +166,8 @@ MIT — free to use, modify, and build on.
 ---
 
 **Part of the free Digital Factory ecosystem**  
-→ [Digital Factory](https://github.com/ram133/digital_factory) · [NEWS](https://github.com/ram133/NEWS) · [Start Here](https://github.com/ram133/start-here)
+→ [Digital Factory](https://github.com/ram133/digital_factory) · [NEWS](https://github.com/ram133/NEWS) · [Start Here](https://github.com/ram133/start-here) · [GROK](https://github.com/ram133/GROK)
 
-Star this repo. Share your referral link. Help others earn while you earn.
+**Star this repo. Share your referral link. Help others earn while you earn.**
 
 Built for @Affiliates27bot · Guam (ChST) · Free infrastructure only
