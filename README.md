@@ -1,24 +1,47 @@
 # Affiliates27bot
 
-**Live site:** [https://ram133.github.io/Affiliates27bot/](https://ram133.github.io/Affiliates27bot/)  
-**Bot:** [@Affiliates27bot](https://t.me/Affiliates27bot)
+**Open-source Telegram bot with a complete affiliate / referral program.**  
+Earn points (and real commissions) by sharing. Forever free core. 100% free infrastructure.
 
-Open-source Telegram bot with a complete **affiliate / referral program**, deals catalog, points redemption, leaderboard and admin tools.
+**Live site:** [https://ram133.github.io/Affiliates27bot/](https://ram133.github.io/Affiliates27bot/)  
+**Bot:** [@Affiliates27bot](https://t.me/Affiliates27bot)  
+**Hub:** [Digital Factory](https://github.com/ram133/digital_factory) · [Start Here](https://github.com/ram133/start-here)
+
+[![Live Site](https://img.shields.io/badge/Live_Site-ram133.github.io%2FAffiliates27bot-22d3ee)](https://ram133.github.io/Affiliates27bot/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Telegram](https://img.shields.io/badge/Bot-@Affiliates27bot-26A5E4)](https://t.me/Affiliates27bot)
+
+> Star this repo if you want more free affiliate tools. Watch for updates.
+
+---
+
+## Why this exists
+
+Most affiliate systems are closed or expensive. This one is open-source, runs on free infrastructure (Telegram + SQLite + GitHub Pages + free Actions), and gives every user a personal referral link from day one.
+
+Use it to:
+- Grow your own audience and earn from referrals
+- Run deals and points for a community
+- Learn how a full affiliate bot works so you can fork and customize it
+
+---
 
 ## Features
 
 - Unique referral deep links (`t.me/Affiliates27bot?start=ref_USERID`)
 - Points system (configurable reward per referral)
-- Leaderboard of top affiliates
-- Deals / product catalog (`/deals`, admin can add/remove)
+- Public leaderboard of top affiliates
+- Deals / product catalog (`/deals` — admin can add/remove)
 - Points redemption store (`/redeem`)
 - Admin panel with stats + management commands
 - Clean inline keyboards + official bot command menu
-- SQLite database (easy to migrate to Postgres)
-- Daily ChST timestamp GitHub Action
-- Beautiful GitHub Pages landing page
+- SQLite database (easy to migrate later if needed)
+- Daily ChST timestamp GitHub Action (keeps the repo active for free)
+- Beautiful free GitHub Pages landing page
 
-## Quick Start
+---
+
+## Quick Start (under 5 minutes)
 
 ```bash
 git clone https://github.com/ram133/Affiliates27bot.git
@@ -30,6 +53,10 @@ cp .env.example .env
 # Edit .env → set BOT_TOKEN and ADMIN_IDS
 python bot.py
 ```
+
+Get a free bot token from [@BotFather](https://t.me/BotFather). No paid services required.
+
+---
 
 ## Commands
 
@@ -51,6 +78,8 @@ python bot.py
 /adddeal Awesome Product | https://affiliate.link | Short description | $29.99
 ```
 
+---
+
 ## How the Affiliate Program Works
 
 1. User gets a personal link via `/referral`
@@ -59,6 +88,20 @@ python bot.py
 4. Points can be redeemed for rewards (`/redeem`)
 
 Default reward: **10 points** per referral (change in `.env` or `config.py`).
+
+Share your link in free communities, Telegram groups, X, Reddit (follow rules), and anywhere people look for free tools and deals.
+
+---
+
+## Free Growth Tips for This Bot
+
+- Post your referral link with real value ("free AI tools + earn points")
+- Add high-quality free or affiliate deals regularly
+- Encourage leaderboard competition
+- Cross-promote from NEWS and Digital Factory
+- Keep the GitHub repo active (daily Action already does this)
+
+---
 
 ## Project Structure
 
@@ -82,6 +125,8 @@ Affiliates27bot/
 └── .env.example
 ```
 
+---
+
 ## Environment Variables
 
 ```env
@@ -90,22 +135,27 @@ ADMIN_IDS=123456789,987654321
 REFERRAL_REWARD=10
 ```
 
-## GitHub Actions
+---
 
-- **Daily Timestamp** – runs every day at 6:00 AM Chamorro Standard Time and commits a `.timestamp` file (keeps the repo active).
-- **Deal Poster** – placeholder ready for future auto-posting of deals to a channel.
+## Roadmap (Free Path)
 
-## Roadmap / Easy Next Steps
+- [ ] More high-converting free/affiliate deals
+- [ ] Multi-level referrals (optional)
+- [ ] Simple public stats page on GitHub Pages
+- [ ] Auto-post new deals via free GitHub Action
+- [ ] Mini App dashboard (when free tooling allows)
 
-- Connect real Telegram Stars payments
-- CryptoBot / USDT payouts
-- Multi-level referrals
-- Mini App dashboard
-- Auto-post deals on a schedule
+---
 
 ## License
 
-MIT — free to use and modify.
+MIT — free to use, modify, and build on.
 
 ---
-Built for @Affiliates27bot · Guam (ChST)
+
+**Part of the free Digital Factory ecosystem**  
+→ [Digital Factory](https://github.com/ram133/digital_factory) · [NEWS](https://github.com/ram133/NEWS) · [Start Here](https://github.com/ram133/start-here)
+
+Star this repo. Share your referral link. Help others earn while you earn.
+
+Built for @Affiliates27bot · Guam (ChST) · Free infrastructure only
