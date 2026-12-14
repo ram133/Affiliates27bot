@@ -79,6 +79,8 @@ Get a free bot token from [@BotFather](https://t.me/BotFather). No paid services
 /adddeal Awesome Product | https://affiliate.link | Short description | $29.99
 ```
 
+**Ready-made free deals:** see [SAMPLE_DEALS.md](SAMPLE_DEALS.md) for copy-paste examples that promote the free ecosystem.
+
 ---
 
 ## How the Affiliate Program Works
@@ -97,7 +99,7 @@ Share your link in free communities, Telegram groups, X, Reddit (follow rules), 
 ## Free Growth Tips for This Bot
 
 - Post your referral link with real value ("free AI tools + earn points")
-- Add high-quality free or affiliate deals regularly
+- Add high-quality free or affiliate deals regularly (start with [SAMPLE_DEALS.md](SAMPLE_DEALS.md))
 - Encourage leaderboard competition
 - Cross-promote from NEWS and Digital Factory
 - Keep the GitHub repo active (daily Action already does this)
@@ -133,6 +135,7 @@ Affiliates27bot/
 │   ├── daily-timestamp.yml
 │   └── post-deal.yml
 ├── index.html          # GitHub Pages landing
+├── SAMPLE_DEALS.md     # Ready-to-paste free deals
 ├── requirements.txt
 └── .env.example
 ```
