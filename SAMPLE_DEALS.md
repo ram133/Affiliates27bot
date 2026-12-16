@@ -11,7 +11,7 @@ Add via the bot admin command:
 
 ---
 
-## Ready-to-use examples
+## Ready-to-use examples (updated 2026-12-16)
 
 ### Free tools & resources
 ```
@@ -34,7 +34,6 @@ Add via the bot admin command:
 /adddeal Ethical Hacking Classes | https://github.com/ram133/ethical-hacking-classes | Full free 2026 ethical hacking curriculum + site | Free
 ```
 
-### Monetization / growth
 ```
 /adddeal Digital Factory Hub | https://github.com/ram133/digital_factory | Free-to-paid product system + growth playbook | Free
 ```
@@ -43,9 +42,17 @@ Add via the bot admin command:
 /adddeal Start Here (Free Resources) | https://github.com/ram133/start-here | Zero-cost entry point into the whole ecosystem | Free
 ```
 
-### Services (soft)
+```
+/adddeal RayGift Mini App | https://github.com/ram133/raygift | Free web mini-app patterns | Free
+```
+
+### Monetization / growth
 ```
 /adddeal Live AI Help ($1/min) | https://github.com/ram133/services | 1-on-1 AI automation, agents & prompt engineering | $1/min
+```
+
+```
+/adddeal GitHub Sponsors | https://github.com/sponsors/ram133 | Support free open-source work | Optional
 ```
 
 ---
@@ -56,8 +63,11 @@ Add via the bot admin command:
 - Keep descriptions short and benefit-focused.
 - Rotate 5–10 active deals.
 - Mention the leaderboard and points so people share their referral links.
-- Cross-promote from NEWS issues and Digital Factory.
+- Cross-promote from NEWS and Digital Factory.
+- Use the new Deal Suggestion issue template on this repo for community ideas.
 
 All infrastructure stays free (Telegram + SQLite + GitHub Pages + free Actions).
 
 Part of the free Digital Factory monetization engine.
+
+**Enterprise trial note:** Use the extra Actions capacity to keep deals and status fresh daily.
