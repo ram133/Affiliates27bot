@@ -12,7 +12,7 @@ Earn points (and real commissions) by sharing. Forever free core. 100% free infr
 [![Telegram](https://img.shields.io/badge/Bot-@Affiliates27bot-26A5E4)](https://t.me/Affiliates27bot)
 [![Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/ram133)
 
-> **Star this repo** if you want more free affiliate tools. **Watch** for updates. Share your referral link and help others earn while you earn.
+> **⭐ Star this repo** if you want more free affiliate tools. **Watch** for updates. Share your referral link and help others earn while you earn.
 
 ---
 
@@ -171,6 +171,6 @@ MIT — free to use, modify, and build on.
 **Part of the free Digital Factory ecosystem**  
 → [Digital Factory](https://github.com/ram133/digital_factory) · [NEWS](https://github.com/ram133/NEWS) · [Start Here](https://github.com/ram133/start-here) · [GROK](https://github.com/ram133/GROK)
 
-**Star this repo. Share your referral link. Help others earn while you earn.**
+**⭐ Star this repo. Share your referral link. Help others earn while you earn.**
 
 Built for @Affiliates27bot · Guam (ChST) · Free infrastructure only
